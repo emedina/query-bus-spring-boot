@@ -1,7 +1,7 @@
 # 🔍 Spring Query Bus
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Java Version](https://img.shields.io/badge/Java-25-blue)
+![Java Version](https://img.shields.io/badge/Java-27-blue)
 ![Test Coverage](https://img.shields.io/badge/coverage-90%25-brightgreen)
 
 A lightweight query bus implementation for Spring Boot applications that enables centralized query handling using Spring's dependency injection capabilities.
@@ -56,7 +56,7 @@ Add the dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.emedina</groupId>
     <artifactId>query-bus-spring-boot</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 
@@ -66,8 +66,8 @@ Add the dependency to your `pom.xml`:
 <!-- Core shared kernel -->
 <dependency>
     <groupId>io.github.emedina</groupId>
-    <artifactId>shared-kernel-query-bus</artifactId>
-    <version>1.0.0</version>
+    <artifactId>architecture-kernel-query-bus</artifactId>
+    <version>1.1.0</version>
 </dependency>
 
 <!-- Spring Context (provided scope) -->
@@ -217,20 +217,20 @@ src/test/java/com/emedina/query/spring/
 
 ## 📋 Dependencies
 
-| Dependency | Version | Purpose |
-|------------|---------|---------|
-| **Spring Framework BOM** | 7.0.2 | Core Spring integration |
-| **Java** | 25 | Runtime platform |
-| **Shared Kernel Query Bus** | 1.0.0 | Query interfaces |
-| **JUnit Jupiter** | 6.0.2 | Testing framework |
-| **AssertJ** | 3.27.6 | Fluent assertions |
-| **Mockito** | 5.21.0 | Mocking framework |
+| Dependency                        | Version | Purpose                 |
+|-----------------------------------|---------|-------------------------|
+| **Spring Framework BOM**          | 7.1.1   | Core Spring integration |
+| **Java**                          | 27      | Runtime platform        |
+| **Architecture Kernel Query Bus** | 1.1.0   | Query interfaces        |
+| **JUnit Jupiter**                 | 6.1.3   | Testing framework       |
+| **AssertJ**                       | 3.27.7  | Fluent assertions       |
+| **Mockito**                       | 5.25.0  | Mocking framework       |
 
 ## 🔧 Development
 
 ### Requirements
 
-- **JDK 25** or higher
+- **JDK 27** or higher
 - **Maven 3.9+**
 - **Spring Framework 7.0+**
 
@@ -263,9 +263,9 @@ mvn versions:display-plugin-updates
 
 ## 📊 Version Compatibility
 
-| Query Bus Spring | Min JDK | Spring Framework | Shared Kernel | Notes |
-|------------------|---------|------------------|---------------|-------|
-| 1.0.x            | 25      | 7.0.0+          | 1.0.0+        | Current |
+| Query Bus Spring | Min JDK | Spring Framework | Shared Kernel | Notes   |
+|------------------|---------|------------------|---------------|---------|
+| 1.1.x            | 27      | 7.1.1+           | 1.1.0+        | Current |
 
 ## 🤝 Contributing
 
