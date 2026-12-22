@@ -1,7 +1,7 @@
 package com.emedina.query.spring.fixtures;
 
-import com.emedina.sharedkernel.query.Query;
-import com.emedina.sharedkernel.query.core.QueryHandler;
+import com.emedina.architecturekernel.query.Query;
+import com.emedina.architecturekernel.query.core.QueryHandler;
 
 /**
  * Test fixture for a query handler without proper generic type information.

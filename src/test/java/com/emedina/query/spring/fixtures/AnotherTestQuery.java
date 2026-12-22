@@ -1,6 +1,6 @@
 package com.emedina.query.spring.fixtures;
 
-import com.emedina.sharedkernel.query.Query;
+import com.emedina.architecturekernel.query.Query;
 
 /**
  * Another test query fixture for testing the query bus.

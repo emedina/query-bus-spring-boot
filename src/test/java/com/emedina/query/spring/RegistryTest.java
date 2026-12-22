@@ -16,7 +16,7 @@ import com.emedina.query.spring.fixtures.AnotherTestQueryHandler;
 import com.emedina.query.spring.fixtures.RawTypeQueryHandler;
 import com.emedina.query.spring.fixtures.TestQuery;
 import com.emedina.query.spring.fixtures.TestQueryHandler;
-import com.emedina.sharedkernel.query.core.QueryHandler;
+import com.emedina.architecturekernel.query.core.QueryHandler;
 
 /**
  * Unit tests for Registry.

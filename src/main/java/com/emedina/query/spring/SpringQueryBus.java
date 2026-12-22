@@ -1,10 +1,9 @@
 package com.emedina.query.spring;
 
+import com.emedina.architecturekernel.query.Query;
+import com.emedina.architecturekernel.query.core.QueryBus;
+import com.emedina.architecturekernel.query.core.QueryHandler;
 import org.springframework.context.annotation.Bean;
-
-import com.emedina.sharedkernel.query.Query;
-import com.emedina.sharedkernel.query.core.QueryBus;
-import com.emedina.sharedkernel.query.core.QueryHandler;
 
 /**
  * Implementation of a query bus backed by Spring's registry.
